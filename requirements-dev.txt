@@ -7,7 +7,7 @@ pytest-sugar==0.9.7  # Better test output formatting
 pytest-randomly==3.12.0  # Random test ordering
 
 # Code Quality
-black==23.7.0
+black==26.3.1
 ruff==0.0.285
 mypy==1.4.1
 
@@ -15,5 +15,5 @@ mypy==1.4.1
 ipython==8.14.0
 
 # Integration test dependencies
-requests==2.31.0
+requests==2.32.4
 websocket-client==1.6.1
